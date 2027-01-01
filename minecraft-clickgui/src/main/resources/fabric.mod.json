@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "clickgui",
+  "version": "${version}",
+  "name": "ClickGUI",
+  "description": "Client-side storage, spawner, and chunk finder outlines for Minecraft 1.21.11.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.clickgui.ClickGuiClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.6",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": ">=0.141.7"
+  }
+}
